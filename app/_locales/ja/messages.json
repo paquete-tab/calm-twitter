@@ -41,6 +41,9 @@
   "titleIsWhoToFollowHidden": {
     "message": "おすすめユーザーを隠す"
   },
+  "titleIsDiscoverMoreHidden": {
+    "message": "もっと見つけるを隠す"
+  },
   "titleIsFontChanged": {
     "message": "Macで日本語フォントをメイリオからヒラギノに変更"
   },

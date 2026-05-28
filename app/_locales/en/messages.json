@@ -45,6 +45,9 @@
   "titleIsWhoToFollowHidden": {
     "message": "Hide Who to follow"
   },
+  "titleIsDiscoverMoreHidden": {
+    "message": "Hide Discover More"
+  },
   "titleIsFontChanged": {
     "message": "Change Japanese font from Meiryo to Hiragino on Mac"
   },

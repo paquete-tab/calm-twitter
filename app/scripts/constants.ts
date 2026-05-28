@@ -16,6 +16,7 @@ export const DEFAULT_SETTINGS = {
   isCommunitiesHidden: true,
   isPremiumHidden: true,
   isVerifiedOrganizationsHidden: true,
+  isDiscoverMoreHidden: true,
 } as const;
 
 export const SECTION_STATES = {
